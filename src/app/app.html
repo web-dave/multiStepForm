@@ -22,7 +22,7 @@
       }
     </nav>
 
-    <form class="step-form" (submit)="submitCurrentStep()" [formRoot]="deliveryForm">
+    <form class="step-form" (submit)="goToStep(1)" [formRoot]="deliveryForm">
       <p class="sr-only" id="step-keyboard-hint">
         Mit Tab und Shift+Tab durch die Felder navigieren. Enter aktiviert Weiter.
       </p>
@@ -62,7 +62,7 @@
           type="button"
           class="action action-ghost"
           [disabled]="isFirstStep()"
-          (click)="goToPreviousStep()"
+          (click)="goToStep(-1)"
         >
           Zurueck
         </button>
